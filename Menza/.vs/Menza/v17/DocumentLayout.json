@@ -1,0 +1,284 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\GitHub\\Suli\\Asztali alkalmaz\u00E1sok fejleszt\u00E9se\\Grafikus\\Menza\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A8775A0A-9FC9-41ED-B02A-8BFF56827DC4}|Menza\\Menza.csproj|d:\\github\\suli\\asztali alkalmaz\u00E1sok fejleszt\u00E9se\\grafikus\\menza\\menza\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{A8775A0A-9FC9-41ED-B02A-8BFF56827DC4}|Menza\\Menza.csproj|solutionrelative:menza\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A8775A0A-9FC9-41ED-B02A-8BFF56827DC4}|Menza\\Menza.csproj|d:\\github\\suli\\asztali alkalmaz\u00E1sok fejleszt\u00E9se\\grafikus\\menza\\menza\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A8775A0A-9FC9-41ED-B02A-8BFF56827DC4}|Menza\\Menza.csproj|solutionrelative:menza\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A8775A0A-9FC9-41ED-B02A-8BFF56827DC4}|Menza\\Menza.csproj|d:\\github\\suli\\asztali alkalmaz\u00E1sok fejleszt\u00E9se\\grafikus\\menza\\menza\\models\\menzacontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A8775A0A-9FC9-41ED-B02A-8BFF56827DC4}|Menza\\Menza.csproj|solutionrelative:menza\\models\\menzacontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A8775A0A-9FC9-41ED-B02A-8BFF56827DC4}|Menza\\Menza.csproj|d:\\github\\suli\\asztali alkalmaz\u00E1sok fejleszt\u00E9se\\grafikus\\menza\\menza\\models\\vendeg.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A8775A0A-9FC9-41ED-B02A-8BFF56827DC4}|Menza\\Menza.csproj|solutionrelative:menza\\models\\vendeg.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A8775A0A-9FC9-41ED-B02A-8BFF56827DC4}|Menza\\Menza.csproj|d:\\github\\suli\\asztali alkalmaz\u00E1sok fejleszt\u00E9se\\grafikus\\menza\\menza\\models\\vendegnapikapcsolo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A8775A0A-9FC9-41ED-B02A-8BFF56827DC4}|Menza\\Menza.csproj|solutionrelative:menza\\models\\vendegnapikapcsolo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A8775A0A-9FC9-41ED-B02A-8BFF56827DC4}|Menza\\Menza.csproj|d:\\github\\suli\\asztali alkalmaz\u00E1sok fejleszt\u00E9se\\grafikus\\menza\\menza\\migrations\\20260320131331_vendegkapcsolo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A8775A0A-9FC9-41ED-B02A-8BFF56827DC4}|Menza\\Menza.csproj|solutionrelative:menza\\migrations\\20260320131331_vendegkapcsolo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A8775A0A-9FC9-41ED-B02A-8BFF56827DC4}|Menza\\Menza.csproj|d:\\github\\suli\\asztali alkalmaz\u00E1sok fejleszt\u00E9se\\grafikus\\menza\\menza\\migrations\\20260412182050_otthoni.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A8775A0A-9FC9-41ED-B02A-8BFF56827DC4}|Menza\\Menza.csproj|solutionrelative:menza\\migrations\\20260412182050_otthoni.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A8775A0A-9FC9-41ED-B02A-8BFF56827DC4}|Menza\\Menza.csproj|d:\\github\\suli\\asztali alkalmaz\u00E1sok fejleszt\u00E9se\\grafikus\\menza\\menza\\models\\vendegnapietkezes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A8775A0A-9FC9-41ED-B02A-8BFF56827DC4}|Menza\\Menza.csproj|solutionrelative:menza\\models\\vendegnapietkezes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A8775A0A-9FC9-41ED-B02A-8BFF56827DC4}|Menza\\Menza.csproj|d:\\github\\suli\\asztali alkalmaz\u00E1sok fejleszt\u00E9se\\grafikus\\menza\\menza\\migrations\\menzacontextmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A8775A0A-9FC9-41ED-B02A-8BFF56827DC4}|Menza\\Menza.csproj|solutionrelative:menza\\migrations\\menzacontextmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A8775A0A-9FC9-41ED-B02A-8BFF56827DC4}|Menza\\Menza.csproj|d:\\github\\suli\\asztali alkalmaz\u00E1sok fejleszt\u00E9se\\grafikus\\menza\\menza\\migrations\\20260320131932_kapcsolovege.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A8775A0A-9FC9-41ED-B02A-8BFF56827DC4}|Menza\\Menza.csproj|solutionrelative:menza\\migrations\\20260320131932_kapcsolovege.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A8775A0A-9FC9-41ED-B02A-8BFF56827DC4}|Menza\\Menza.csproj|d:\\github\\suli\\asztali alkalmaz\u00E1sok fejleszt\u00E9se\\grafikus\\menza\\menza\\models\\napietkezes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A8775A0A-9FC9-41ED-B02A-8BFF56827DC4}|Menza\\Menza.csproj|solutionrelative:menza\\models\\napietkezes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A8775A0A-9FC9-41ED-B02A-8BFF56827DC4}|Menza\\Menza.csproj|d:\\github\\suli\\asztali alkalmaz\u00E1sok fejleszt\u00E9se\\grafikus\\menza\\menza\\models\\desszert.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A8775A0A-9FC9-41ED-B02A-8BFF56827DC4}|Menza\\Menza.csproj|solutionrelative:menza\\models\\desszert.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A8775A0A-9FC9-41ED-B02A-8BFF56827DC4}|Menza\\Menza.csproj|d:\\github\\suli\\asztali alkalmaz\u00E1sok fejleszt\u00E9se\\grafikus\\menza\\menza\\models\\leves.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A8775A0A-9FC9-41ED-B02A-8BFF56827DC4}|Menza\\Menza.csproj|solutionrelative:menza\\models\\leves.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A8775A0A-9FC9-41ED-B02A-8BFF56827DC4}|Menza\\Menza.csproj|d:\\github\\suli\\asztali alkalmaz\u00E1sok fejleszt\u00E9se\\grafikus\\menza\\menza\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A8775A0A-9FC9-41ED-B02A-8BFF56827DC4}|Menza\\Menza.csproj|solutionrelative:menza\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A8775A0A-9FC9-41ED-B02A-8BFF56827DC4}|Menza\\Menza.csproj|d:\\github\\suli\\asztali alkalmaz\u00E1sok fejleszt\u00E9se\\grafikus\\menza\\menza\\models\\foetel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A8775A0A-9FC9-41ED-B02A-8BFF56827DC4}|Menza\\Menza.csproj|solutionrelative:menza\\models\\foetel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A8775A0A-9FC9-41ED-B02A-8BFF56827DC4}|Menza\\Menza.csproj|d:\\github\\suli\\asztali alkalmaz\u00E1sok fejleszt\u00E9se\\grafikus\\menza\\menza\\migrations\\20260320131523_kapcsolo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A8775A0A-9FC9-41ED-B02A-8BFF56827DC4}|Menza\\Menza.csproj|solutionrelative:menza\\migrations\\20260320131523_kapcsolo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 9,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "MenzaContext.cs",
+              "DocumentMoniker": "D:\\GitHub\\Suli\\Asztali alkalmaz\u00E1sok fejleszt\u00E9se\\Grafikus\\Menza\\Menza\\Models\\MenzaContext.cs",
+              "RelativeDocumentMoniker": "Menza\\Models\\MenzaContext.cs",
+              "ToolTip": "D:\\GitHub\\Suli\\Asztali alkalmaz\u00E1sok fejleszt\u00E9se\\Grafikus\\Menza\\Menza\\Models\\MenzaContext.cs",
+              "RelativeToolTip": "Menza\\Models\\MenzaContext.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAA6wBwAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-20T12:07:34.572Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "20260320131331_vendegKapcsolo.cs",
+              "DocumentMoniker": "D:\\GitHub\\Suli\\Asztali alkalmaz\u00E1sok fejleszt\u00E9se\\Grafikus\\Menza\\Menza\\Migrations\\20260320131331_vendegKapcsolo.cs",
+              "RelativeDocumentMoniker": "Menza\\Migrations\\20260320131331_vendegKapcsolo.cs",
+              "ToolTip": "D:\\GitHub\\Suli\\Asztali alkalmaz\u00E1sok fejleszt\u00E9se\\Grafikus\\Menza\\Menza\\Migrations\\20260320131331_vendegKapcsolo.cs",
+              "RelativeToolTip": "Menza\\Migrations\\20260320131331_vendegKapcsolo.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-20T13:13:31.221Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "VendegNapiKapcsolo.cs",
+              "DocumentMoniker": "D:\\GitHub\\Suli\\Asztali alkalmaz\u00E1sok fejleszt\u00E9se\\Grafikus\\Menza\\Menza\\Models\\VendegNapiKapcsolo.cs",
+              "RelativeDocumentMoniker": "Menza\\Models\\VendegNapiKapcsolo.cs",
+              "ToolTip": "D:\\GitHub\\Suli\\Asztali alkalmaz\u00E1sok fejleszt\u00E9se\\Grafikus\\Menza\\Menza\\Models\\VendegNapiKapcsolo.cs",
+              "RelativeToolTip": "Menza\\Models\\VendegNapiKapcsolo.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAA0AAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-20T13:04:24.018Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Foetel.cs",
+              "DocumentMoniker": "D:\\GitHub\\Suli\\Asztali alkalmaz\u00E1sok fejleszt\u00E9se\\Grafikus\\Menza\\Menza\\Models\\Foetel.cs",
+              "RelativeDocumentMoniker": "Menza\\Models\\Foetel.cs",
+              "ToolTip": "D:\\GitHub\\Suli\\Asztali alkalmaz\u00E1sok fejleszt\u00E9se\\Grafikus\\Menza\\Menza\\Models\\Foetel.cs",
+              "RelativeToolTip": "Menza\\Models\\Foetel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-20T12:00:30.652Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Leves.cs",
+              "DocumentMoniker": "D:\\GitHub\\Suli\\Asztali alkalmaz\u00E1sok fejleszt\u00E9se\\Grafikus\\Menza\\Menza\\Models\\Leves.cs",
+              "RelativeDocumentMoniker": "Menza\\Models\\Leves.cs",
+              "ToolTip": "D:\\GitHub\\Suli\\Asztali alkalmaz\u00E1sok fejleszt\u00E9se\\Grafikus\\Menza\\Menza\\Models\\Leves.cs",
+              "RelativeToolTip": "Menza\\Models\\Leves.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-20T12:00:05.978Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Desszert.cs",
+              "DocumentMoniker": "D:\\GitHub\\Suli\\Asztali alkalmaz\u00E1sok fejleszt\u00E9se\\Grafikus\\Menza\\Menza\\Models\\Desszert.cs",
+              "RelativeDocumentMoniker": "Menza\\Models\\Desszert.cs",
+              "ToolTip": "D:\\GitHub\\Suli\\Asztali alkalmaz\u00E1sok fejleszt\u00E9se\\Grafikus\\Menza\\Menza\\Models\\Desszert.cs",
+              "RelativeToolTip": "Menza\\Models\\Desszert.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-20T11:59:59.083Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Vendeg.cs",
+              "DocumentMoniker": "D:\\GitHub\\Suli\\Asztali alkalmaz\u00E1sok fejleszt\u00E9se\\Grafikus\\Menza\\Menza\\Models\\Vendeg.cs",
+              "RelativeDocumentMoniker": "Menza\\Models\\Vendeg.cs",
+              "ToolTip": "D:\\GitHub\\Suli\\Asztali alkalmaz\u00E1sok fejleszt\u00E9se\\Grafikus\\Menza\\Menza\\Models\\Vendeg.cs",
+              "RelativeToolTip": "Menza\\Models\\Vendeg.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-20T11:59:46.395Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "NapiEtkezes.cs",
+              "DocumentMoniker": "D:\\GitHub\\Suli\\Asztali alkalmaz\u00E1sok fejleszt\u00E9se\\Grafikus\\Menza\\Menza\\Models\\NapiEtkezes.cs",
+              "RelativeDocumentMoniker": "Menza\\Models\\NapiEtkezes.cs",
+              "ToolTip": "D:\\GitHub\\Suli\\Asztali alkalmaz\u00E1sok fejleszt\u00E9se\\Grafikus\\Menza\\Menza\\Models\\NapiEtkezes.cs",
+              "RelativeToolTip": "Menza\\Models\\NapiEtkezes.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABAAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-20T11:59:20.337Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "D:\\GitHub\\Suli\\Asztali alkalmaz\u00E1sok fejleszt\u00E9se\\Grafikus\\Menza\\Menza\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "Menza\\MainWindow.xaml.cs",
+              "ToolTip": "D:\\GitHub\\Suli\\Asztali alkalmaz\u00E1sok fejleszt\u00E9se\\Grafikus\\Menza\\Menza\\MainWindow.xaml.cs",
+              "RelativeToolTip": "Menza\\MainWindow.xaml.cs",
+              "ViewState": "AgIAAG8AAAAAAAAAAAAAANcAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-20T11:52:36.475Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "D:\\GitHub\\Suli\\Asztali alkalmaz\u00E1sok fejleszt\u00E9se\\Grafikus\\Menza\\Menza\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "Menza\\MainWindow.xaml",
+              "ToolTip": "D:\\GitHub\\Suli\\Asztali alkalmaz\u00E1sok fejleszt\u00E9se\\Grafikus\\Menza\\Menza\\MainWindow.xaml",
+              "RelativeToolTip": "Menza\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-03-20T11:52:37.901Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "20260320131932_kapcsolovege.cs",
+              "DocumentMoniker": "D:\\GitHub\\Suli\\Asztali alkalmaz\u00E1sok fejleszt\u00E9se\\Grafikus\\Menza\\Menza\\Migrations\\20260320131932_kapcsolovege.cs",
+              "RelativeDocumentMoniker": "Menza\\Migrations\\20260320131932_kapcsolovege.cs",
+              "ToolTip": "D:\\GitHub\\Suli\\Asztali alkalmaz\u00E1sok fejleszt\u00E9se\\Grafikus\\Menza\\Menza\\Migrations\\20260320131932_kapcsolovege.cs",
+              "RelativeToolTip": "Menza\\Migrations\\20260320131932_kapcsolovege.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-20T13:19:32.606Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "App.xaml.cs",
+              "DocumentMoniker": "D:\\GitHub\\Suli\\Asztali alkalmaz\u00E1sok fejleszt\u00E9se\\Grafikus\\Menza\\Menza\\App.xaml.cs",
+              "RelativeDocumentMoniker": "Menza\\App.xaml.cs",
+              "ToolTip": "D:\\GitHub\\Suli\\Asztali alkalmaz\u00E1sok fejleszt\u00E9se\\Grafikus\\Menza\\Menza\\App.xaml.cs",
+              "RelativeToolTip": "Menza\\App.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-12T18:05:41.61Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "20260320131523_kapcsolo.cs",
+              "DocumentMoniker": "D:\\GitHub\\Suli\\Asztali alkalmaz\u00E1sok fejleszt\u00E9se\\Grafikus\\Menza\\Menza\\Migrations\\20260320131523_kapcsolo.cs",
+              "RelativeDocumentMoniker": "Menza\\Migrations\\20260320131523_kapcsolo.cs",
+              "ToolTip": "D:\\GitHub\\Suli\\Asztali alkalmaz\u00E1sok fejleszt\u00E9se\\Grafikus\\Menza\\Menza\\Migrations\\20260320131523_kapcsolo.cs",
+              "RelativeToolTip": "Menza\\Migrations\\20260320131523_kapcsolo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAABFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-20T13:15:23.526Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "20260412182050_Otthoni.cs",
+              "DocumentMoniker": "D:\\GitHub\\Suli\\Asztali alkalmaz\u00E1sok fejleszt\u00E9se\\Grafikus\\Menza\\Menza\\Migrations\\20260412182050_Otthoni.cs",
+              "RelativeDocumentMoniker": "Menza\\Migrations\\20260412182050_Otthoni.cs",
+              "ToolTip": "D:\\GitHub\\Suli\\Asztali alkalmaz\u00E1sok fejleszt\u00E9se\\Grafikus\\Menza\\Menza\\Migrations\\20260412182050_Otthoni.cs",
+              "RelativeToolTip": "Menza\\Migrations\\20260412182050_Otthoni.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-12T18:20:50.413Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "VendegNapiEtkezes.cs",
+              "DocumentMoniker": "D:\\GitHub\\Suli\\Asztali alkalmaz\u00E1sok fejleszt\u00E9se\\Grafikus\\Menza\\Menza\\Models\\VendegNapiEtkezes.cs",
+              "RelativeDocumentMoniker": "Menza\\Models\\VendegNapiEtkezes.cs",
+              "ToolTip": "D:\\GitHub\\Suli\\Asztali alkalmaz\u00E1sok fejleszt\u00E9se\\Grafikus\\Menza\\Menza\\Models\\VendegNapiEtkezes.cs",
+              "RelativeToolTip": "Menza\\Models\\VendegNapiEtkezes.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-14T20:20:40.305Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "MenzaContextModelSnapshot.cs",
+              "DocumentMoniker": "D:\\GitHub\\Suli\\Asztali alkalmaz\u00E1sok fejleszt\u00E9se\\Grafikus\\Menza\\Menza\\Migrations\\MenzaContextModelSnapshot.cs",
+              "RelativeDocumentMoniker": "Menza\\Migrations\\MenzaContextModelSnapshot.cs",
+              "ToolTip": "D:\\GitHub\\Suli\\Asztali alkalmaz\u00E1sok fejleszt\u00E9se\\Grafikus\\Menza\\Menza\\Migrations\\MenzaContextModelSnapshot.cs",
+              "RelativeToolTip": "Menza\\Migrations\\MenzaContextModelSnapshot.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-12T18:12:43.32Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
